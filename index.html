@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>portfolio: MEKHANA RAMAN P</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Side Chapter Navigation -->
+  <nav class="chapter-rail" aria-label="Scroll sections">
+    <button class="chapter-dot is-active" data-target="0" title="01 // Intro">
+      <span class="dot"></span>
+      <span class="label">01 INTRO</span>
+    </button>
+    <button class="chapter-dot" data-target="0.32" title="02 // Spider-Man Focus">
+      <span class="dot"></span>
+      <span class="label">02 SPIDEY</span>
+    </button>
+    <button class="chapter-dot" data-target="0.92" title="03 // Blueprint Zoom Out">
+      <span class="dot"></span>
+      <span class="label">03 STARK</span>
+    </button>
+    <button class="chapter-dot" data-target="portfolio" title="04 // Portfolio">
+      <span class="dot"></span>
+      <span class="label">04 WORK</span>
+    </button>
+  </nav>
+
+  <!-- Scroll-Driven Hero Stage (430vh track with 100vh sticky viewport) -->
+  <section class="scroll-stage" id="scrollStage" aria-label="Interactive Portfolio Showcase">
+    <div class="sticky-viewport" id="stickyViewport">
+      <div class="bg-layer bg-crimson" id="bgCrimson"></div>
+      <div class="bg-layer bg-blueprint" id="bgBlueprint"></div>
+      <div class="tech-grid" id="techGrid" aria-hidden="true"></div>
+
+      <!-- ACT 1 & 2: First Picture (Full-Bleed Background -> Focus on Spider-Man Side) -->
+      <div class="spidey-layer" id="spideyLayer">
+        <div class="spidey-card" id="spideyCard">
+          <img
+            src="assets/hero-spidey.jpg"
+            alt="Split portrait of Mekhana Raman P and Spider-Man schematic illustration"
+            class="spidey-img"
+            id="spideyImg"
+          />
+          <div class="spidey-face-mask" id="spideyFaceMask" aria-hidden="true"></div>
+          <div class="spidey-edge-feather" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Animated White Spider-Man Web & Schematic Doodling Overlay -->
+      <svg
+        class="doodle-overlay"
+        id="doodleOverlay"
+        viewBox="0 0 1600 900"
+        preserveAspectRatio="xMidYMid slice"
+        aria-hidden="true"
+      >
+        <g class="doodle-group" fill="none" stroke="rgba(255,255,255,0.78)" stroke-linecap="round">
+          <path class="draw-line" data-len="1300" d="M 520 395 L 1560 75" stroke-width="1.4" />
+          <path class="draw-line" data-len="1200" d="M 520 395 L 1580 315" stroke-width="1.2" />
+          <path class="draw-line" data-len="1250" d="M 520 395 L 1560 585" stroke-width="1.5" />
+          <path class="draw-line" data-len="1150" d="M 520 395 L 1380 875" stroke-width="1.3" />
+          <path class="draw-line" data-len="980" d="M 520 395 L 980 890" stroke-width="1.1" />
+          <path class="draw-line" data-len="920" d="M 520 395 L 1140 18" stroke-width="1.1" />
+
+          <path class="draw-line" data-len="1050" d="M 670 275 Q 745 355 700 460 Q 655 540 570 575" stroke-width="1.3" />
+          <path class="draw-line" data-len="1350" d="M 825 235 Q 945 360 885 520 Q 815 645 680 700" stroke-width="1.5" />
+          <path class="draw-line" data-len="1650" d="M 1010 190 Q 1175 375 1100 595 Q 995 770 810 835" stroke-width="1.3" />
+          <path class="draw-line" data-len="1800" d="M 1220 140 Q 1425 385 1335 670 Q 1220 850 1020 890" stroke-width="1.1" stroke-dasharray="10 7" />
+
+          <path
+            class="draw-line"
+            data-len="1400"
+            d="M 880 860 L 880 760 L 925 760 L 925 710 L 950 710 L 950 640 L 968 640 L 968 585 L 976 585 L 976 540 L 982 540 L 982 585 L 990 585 L 990 640 L 1010 640 L 1010 735 L 1055 735 L 1055 805 L 1110 805 L 1110 695 L 1165 695 L 1165 775 L 1220 775 L 1220 730 L 1275 730 L 1275 820 L 1340 820 L 1340 755 L 1385 755 L 1385 860"
+            stroke-width="1.6"
+          />
+          <circle class="draw-line" data-len="400" cx="1220" cy="300" r="54" stroke-width="1.2" stroke-dasharray="6 5" />
+          <circle class="draw-line" data-len="240" cx="1220" cy="300" r="32" stroke-width="1" />
+          <path class="draw-line" data-len="500" d="M 1140 300 L 1300 300 M 1220 220 L 1220 380" stroke-width="1" />
+          <path class="draw-line" data-len="600" d="M 920 170 L 1055 112 L 1430 112" stroke-width="1.2" />
+          <path class="draw-line" data-len="500" d="M 990 480 L 1110 430 L 1460 430" stroke-width="1.2" />
+        </g>
+        <g class="doodle-labels" fill="rgba(255,255,255,0.88)" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2">
+          <text x="1080" y="100">VECTOR.WEB // SCHEMATIC_02</text>
+          <text x="1132" y="418">CREATIVE ALTER-EGO</text>
+          <text x="1285" y="295">TARGET LOCK: 616</text>
+        </g>
+      </svg>
+
+      <!-- Spider-Man Focus Caption Badge -->
+      <div class="spidey-callout" id="spideyCallout">
+        <span class="callout-tag">// FOCUS: ALTER-EGO &amp; SKETCH</span>
+        <h2 class="callout-title">THINKING IN WEBS &amp; WIREFRAMES</h2>
+        <p class="callout-sub">Keep scrolling to reveal the core architecture.</p>
+      </div>
+
+      <!-- ACT 1: Blended Square Name Box -->
+      <div class="hero-box-wrap" id="heroBoxWrap">
+        <div class="portfolio-box" id="portfolioBox">
+          <div class="box-corner tl"></div>
+          <div class="box-corner tr"></div>
+          <div class="box-corner bl"></div>
+          <div class="box-corner br"></div>
+
+          <div class="box-meta">
+            <span>ISSUE #01</span>
+            <span>// B.TECH CSE</span>
+          </div>
+
+          <div class="box-main-text">
+            <span class="box-prefix">portfolio:</span>
+            <h1 class="box-name">MEKHANA RAMAN P</h1>
+          </div>
+
+          <div class="box-divider"></div>
+
+          <p class="box-tagline">
+            Computer Science student blending full-stack development, AI/ML engineering &amp; creative media design.
+          </p>
+
+          <div class="box-actions">
+            <a href="#portfolio-content" class="box-btn">EXPLORE WORK</a>
+            <span class="scroll-cue">
+              <span class="scroll-arrow">↓</span> SCROLL TO ZOOM
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACT 3: Second Picture (Iron Man Blueprint Zoom-Out) -->
+      <div class="ironman-layer" id="ironmanLayer">
+        <div class="ironman-stage">
+          <div class="ironman-frame" id="ironmanFrame">
+            <img
+              src="assets/ironman-blueprint.jpg"
+              alt="Iron Man Stark technology blueprint schematic"
+              class="ironman-img"
+              id="ironmanImg"
+            />
+            <div class="ironman-hud-ring" id="ironmanHudRing" aria-hidden="true"></div>
+          </div>
+
+          <div class="stark-hud-bar" id="starkHudBar">
+            <div class="stark-hud-col">
+              <span class="hud-code">SYS // MK-85 BLUEPRINT</span>
+              <h3>ENGINEERED PRECISION</h3>
+              <p>B.Tech CSE (CGPA 8.9) — AI/ML models, full-stack systems, and visual storytelling.</p>
+            </div>
+            <div class="stark-hud-col stark-hud-meta">
+              <ul class="hud-specs">
+                <li><span>OWNER</span><strong>MEKHANA RAMAN P</strong></li>
+                <li><span>FOCUS</span><strong>AI/ML · FULL-STACK · MEDIA</strong></li>
+              </ul>
+              <a href="#portfolio-content" class="hud-cta">ENTER PORTFOLIO ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-progress-bar" aria-hidden="true">
+        <div class="scroll-progress-fill" id="scrollProgressFill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO BODY WITH UNIQUE SECTION ANIMATIONS, SCROLL FEATHERS & SWINGING SPIDER-MAN -->
+  <main class="portfolio-main" id="portfolio-content">
+    <header class="site-header">
+      <div class="header-inner">
+        <span class="brand-pill">portfolio: <strong>MEKHANA RAMAN P</strong></span>
+        <nav class="main-nav" aria-label="Portfolio sections">
+          <a href="#summary" data-open-sec="summary">Summary</a>
+          <a href="#education" data-open-sec="education">Education</a>
+          <a href="#skills" data-open-sec="skills">Skills</a>
+          <a href="#experience" data-open-sec="experience">Experience</a>
+          <a href="#projects" data-open-sec="projects">Projects</a>
+          <a href="#leadership" data-open-sec="leadership">Leadership</a>
+          <a href="#certifications" data-open-sec="certifications">Certifications</a>
+          <a href="#contact" data-open-sec="contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Swinging Spider-Man Rig (moves & drops below whichever section is opened/active!) -->
+    <div class="spidey-swinger" id="spideySwinger" aria-hidden="true">
+      <div class="swinger-anchor-dot"></div>
+      <div class="swinger-pendulum" id="swingerPendulum">
+        <div class="swinger-thread"></div>
+        <button type="button" class="swinger-sprite-btn" id="swingerSpriteBtn" title="Thwip! Click to swing">
+          <img src="assets/spidey-swing.png" alt="" class="swinger-img" />
+        </button>
+        <span class="swinger-badge" id="swingerBadge">SWINGING // SUMMARY</span>
+      </div>
+    </div>
+
+    <!-- 01 SUMMARY (Curtain Feather + Animated Stat Counters) -->
+    <section class="section sec-summary is-opened" id="summary" data-label="SUMMARY" data-anim="curtain">
+      <div class="scroll-feather feather-crimson" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="summary">
+          <div>
+            <span class="section-eyebrow">01 // SUMMARY</span>
+            <h2 class="section-heading">Creative Instinct Meets Technical Craft</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">OPENED ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="summary-grid">
+            <div class="summary-copy anim-curtain-item">
+              <p class="section-lead">
+                B. Tech – Computer Science student with a solid understanding of programming concepts, along with proficiency
+                in backend and frontend development and a good understanding of database systems. Demonstrates strong analytical
+                thinking, problem-solving abilities, and a keen interest in the evolving tech landscape. Experienced in a media
+                team, enhancing technical, creative, and editing skills. Seeking opportunities to apply knowledge and grow in a
+                professional environment.
+              </p>
+              <div class="contact-strip">
+                <a href="mailto:mekhanaramanp06@gmail.com" class="chip-link">mekhanaramanp06@gmail.com</a>
+                <a href="tel:+917510923768" class="chip-link">+91 7510923768</a>
+                <a href="https://www.linkedin.com/in/mekhana-raman-p" target="_blank" rel="noopener noreferrer" class="chip-link">
+                  linkedin.com/in/mekhana-raman-p ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="summary-stats">
+              <div class="stat-card anim-curtain-item" style="--delay: 0.08s">
+                <span class="stat-num" data-count="8.9" data-decimals="1">8.9</span>
+                <span class="stat-label">B.Tech CSE CGPA</span>
+              </div>
+              <div class="stat-card anim-curtain-item" style="--delay: 0.16s">
+                <span class="stat-num" data-count="98.4" data-decimals="1" data-suffix="%">98.4%</span>
+                <span class="stat-label">Higher Secondary CS</span>
+              </div>
+              <div class="stat-card anim-curtain-item" style="--delay: 0.24s">
+                <span class="stat-num" data-count="4" data-decimals="0">4</span>
+                <span class="stat-label">Internships &amp; Media Roles</span>
+              </div>
+              <div class="stat-card anim-curtain-item" style="--delay: 0.32s">
+                <span class="stat-num" data-count="5" data-decimals="0">5</span>
+                <span class="stat-label">Workshops &amp; Certifications</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 02 EDUCATION (Scroll-Growing Timeline + Feathered 3D Milestones) -->
+    <section class="section sec-education" id="education" data-label="EDUCATION" data-anim="timeline">
+      <div class="scroll-feather feather-ice" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="education">
+          <div>
+            <span class="section-eyebrow">02 // EDUCATION</span>
+            <h2 class="section-heading">Academic Foundation</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="edu-timeline">
+            <div class="edu-spine" aria-hidden="true">
+              <div class="edu-spine-fill"></div>
+            </div>
+
+            <article class="edu-item edu-left">
+              <span class="edu-node" aria-hidden="true"></span>
+              <div class="edu-card">
+                <div class="edu-top">
+                  <span class="edu-period">2024 – 2028</span>
+                  <span class="edu-score">CGPA: 8.9</span>
+                </div>
+                <h3>Saintgits College of Engineering</h3>
+                <p>BTech in Computer Science Engineering</p>
+              </div>
+            </article>
+
+            <article class="edu-item edu-right">
+              <span class="edu-node" aria-hidden="true"></span>
+              <div class="edu-card">
+                <div class="edu-top">
+                  <span class="edu-period">2022 – 2024</span>
+                  <span class="edu-score">Percentage: 98.4%</span>
+                </div>
+                <h3>Nirmala Bhavan Higher Secondary School</h3>
+                <p>Higher Secondary Education in Computer Science</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 03 SKILLS (Scroll-Parallax Drift Rows + Staggered Matrix Cascade) -->
+    <section class="section sec-skills" id="skills" data-label="SKILLS" data-anim="matrix">
+      <div class="scroll-feather feather-pink" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="skills">
+          <div>
+            <span class="section-eyebrow">03 // SKILLS</span>
+            <h2 class="section-heading">Technical &amp; Creative Stack</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="skills-matrix">
+            <div class="skill-group drift-left" style="--i: 0">
+              <h4>Programming &amp; OS</h4>
+              <div class="pill-row">
+                <span class="skill-pill">C</span>
+                <span class="skill-pill">C++</span>
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">Java</span>
+                <span class="skill-pill">PHP</span>
+                <span class="skill-pill">Linux</span>
+              </div>
+            </div>
+
+            <div class="skill-group drift-right" style="--i: 1">
+              <h4>Web / Frameworks</h4>
+              <div class="pill-row">
+                <span class="skill-pill">HTML</span>
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">CSS</span>
+                <span class="skill-pill">Angular (Basics)</span>
+                <span class="skill-pill">UI/UX</span>
+              </div>
+            </div>
+
+            <div class="skill-group drift-left" style="--i: 2">
+              <h4>Database</h4>
+              <div class="pill-row">
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">SQL Plus</span>
+              </div>
+            </div>
+
+            <div class="skill-group drift-right" style="--i: 3">
+              <h4>Core Concepts</h4>
+              <div class="pill-row">
+                <span class="skill-pill">Data Structures</span>
+                <span class="skill-pill">Blockchain</span>
+                <span class="skill-pill">AI/ML</span>
+                <span class="skill-pill">Problem Solving</span>
+              </div>
+            </div>
+
+            <div class="skill-group drift-left" style="--i: 4">
+              <h4>Tools</h4>
+              <div class="pill-row">
+                <span class="skill-pill">MS Office</span>
+                <span class="skill-pill">LibreOffice</span>
+                <span class="skill-pill">Figma</span>
+                <span class="skill-pill">Adobe Photoshop</span>
+                <span class="skill-pill">Premiere Pro</span>
+                <span class="skill-pill">GitHub</span>
+              </div>
+            </div>
+
+            <div class="skill-group drift-right" style="--i: 5">
+              <h4>Soft Skills</h4>
+              <div class="pill-row">
+                <span class="skill-pill">Editing</span>
+                <span class="skill-pill">Designing</span>
+                <span class="skill-pill">Leadership</span>
+                <span class="skill-pill">Teamwork</span>
+                <span class="skill-pill">Time Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 04 EXPERIENCE (3D Perspective Unfold + Feathered Clip Wipe) -->
+    <section class="section sec-experience" id="experience" data-label="EXPERIENCE" data-anim="flip">
+      <div class="scroll-feather feather-crimson" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="experience">
+          <div>
+            <span class="section-eyebrow">04 // EXPERIENCE</span>
+            <h2 class="section-heading">Industry Internships &amp; Media Leadership</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="exp-grid">
+            <article class="exp-card" style="--i: 0">
+              <div class="exp-head">
+                <div>
+                  <span class="exp-type">LEADERSHIP · MEDIA</span>
+                  <h3>ACM Media Team – Social Media Head</h3>
+                </div>
+                <span class="exp-date">2026 – Present</span>
+              </div>
+              <ul>
+                <li>Led the ACM chapter's social media activities, overseeing content planning and digital communication.</li>
+                <li>Managed social media platforms by creating, coordinating, and publishing engaging content to promote events and initiatives.</li>
+                <li>Collaborated with the team to develop creative promotional strategies, improve audience engagement, and strengthen the chapter's online presence.</li>
+              </ul>
+            </article>
+
+            <article class="exp-card" style="--i: 1">
+              <div class="exp-head">
+                <div>
+                  <span class="exp-type">ENGINEERING INTERNSHIP</span>
+                  <h3>Intern, Akira Software Solution Inc</h3>
+                </div>
+                <span class="exp-date">2026</span>
+              </div>
+              <ul>
+                <li>Worked on a project focused on optimizing school teacher scheduling.</li>
+                <li>Developed AI/ML based system to analyse teacher workloads and determine whether schedules were overloaded or manageable.</li>
+                <li>Implemented the solution using Python, Streamlit for the user interface and Pickle for model deployment and data handling.</li>
+              </ul>
+            </article>
+
+            <article class="exp-card" style="--i: 2">
+              <div class="exp-head">
+                <div>
+                  <span class="exp-type">CREATIVE · PRODUCTION</span>
+                  <h3>TEDx Media Team</h3>
+                </div>
+                <span class="exp-date">2025 – 2026</span>
+              </div>
+              <ul>
+                <li>Collaborated with the media team to create and manage digital content, ensuring consistent branding and audience engagement.</li>
+                <li>Edited and produced visual content (videos, posters, social media creatives) to support event promotion and communication.</li>
+                <li>Coordinated with team members to meet deadlines and contribute to the successful execution of event-related campaigns.</li>
+              </ul>
+            </article>
+
+            <article class="exp-card" style="--i: 3">
+              <div class="exp-head">
+                <div>
+                  <span class="exp-type">FRONTEND INTERNSHIP</span>
+                  <h3>Intern, ALB Technologies Pvt. Ltd.</h3>
+                </div>
+                <span class="exp-date">2025</span>
+              </div>
+              <ul>
+                <li>Gained insight into real-world development practices, including team collaboration and project workflows.</li>
+                <li>Acquired hands-on knowledge of Angular, including component-based architecture and application flow.</li>
+                <li>Observed and learned the software development lifecycle within a professional environment, including team collaboration and project management practices.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 05 PROJECTS (Depth Parallax + Mouse-Follow Blueprint Spotlight) -->
+    <section class="section sec-projects" id="projects" data-label="PROJECTS" data-anim="spotlight">
+      <div class="scroll-feather feather-ice" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="projects">
+          <div>
+            <span class="section-eyebrow">05 // PROJECTS</span>
+            <h2 class="section-heading">Featured Engineering &amp; AI Builds</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="cards-grid">
+            <article class="project-card" style="--i: 0">
+              <span class="card-index">01 // AI &amp; FORECASTING</span>
+              <h3>AI-Based Weather-Driven Hourly Energy Consumption Prediction and Calculation</h3>
+              <ul>
+                <li>Designed an AI-driven model for predicting hourly energy consumption by analysing the relationship between weather conditions and electricity demand.</li>
+                <li>Integrated and processed large-scale energy and meteorological datasets to build a scalable forecasting framework for improved energy management and planning.</li>
+              </ul>
+              <span class="card-tag">AI/ML · DATA PROCESSING · FORECASTING</span>
+            </article>
+
+            <article class="project-card" style="--i: 1">
+              <span class="card-index">02 // FULL-STACK WEB</span>
+              <h3>Campus Food Pre-ordering and Delivery</h3>
+              <ul>
+                <li>Designed and developed a web-based Campus Food Delivery System to streamline food ordering and reduce wait times within college premises.</li>
+                <li>Implemented real-time menu and order management with full-stack development and database integration, enabling efficient order processing, availability tracking, and vendor administration.</li>
+              </ul>
+              <span class="card-tag">HTML · CSS · JS · DATABASE</span>
+            </article>
+
+            <article class="project-card" style="--i: 2">
+              <span class="card-index">03 // RANDOM FOREST ML</span>
+              <h3>AI – Teacher Workload Stimulator</h3>
+              <ul>
+                <li>Designed an AI-driven project focused on teachers' duty schedules, which predict whether a schedule is overloaded or balanced.</li>
+                <li>Implemented the solution using Random Forest AI/ML model with Python, Streamlit and Pickle for model handling and deployment.</li>
+              </ul>
+              <span class="card-tag">PYTHON · RANDOM FOREST · STREAMLIT · PICKLE</span>
+            </article>
+
+            <article class="project-card" style="--i: 3">
+              <span class="card-index">04 // OBJECT-ORIENTED JAVA</span>
+              <h3>Academic Performance Evaluation System</h3>
+              <ul>
+                <li>Developed a Java-based Grade Calculator application with a GUI using Swing, incorporating input validation, dynamic result display, and grade computation features.</li>
+                <li>Applied object-oriented design principles by structuring the system into modular classes, enabling efficient data handling and formatted report generation for improved user experience.</li>
+              </ul>
+              <span class="card-tag">JAVA · SWING GUI · OOP</span>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 06 LEADERSHIP & ACTIVITIES (Elastic Web-Node Cascade) -->
+    <section class="section sec-leadership" id="leadership" data-label="LEADERSHIP" data-anim="nodes">
+      <div class="scroll-feather feather-pink" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="leadership">
+          <div>
+            <span class="section-eyebrow">06 // LEADERSHIP &amp; ACTIVITIES</span>
+            <h2 class="section-heading">Community, Initiative &amp; Teamwork</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="leadership-grid">
+            <article class="lead-card" style="--i: 0">
+              <span class="lead-badge">NODE 01</span>
+              <h3>ACM Social Media Head</h3>
+              <p>
+                Demonstrating leadership in managing social media strategies, guiding creative teams, coordinating digital
+                campaigns, and enhancing audience engagement through effective communication and content planning.
+              </p>
+            </article>
+
+            <article class="lead-card" style="--i: 1">
+              <span class="lead-badge">NODE 02</span>
+              <h3>ACM Student Chapter Bootcamp Participant</h3>
+              <p>
+                Enhancing problem-solving and programming skills while developing teamwork, communication, and networking
+                abilities through collaborative activities.
+              </p>
+            </article>
+
+            <article class="lead-card" style="--i: 2">
+              <span class="lead-badge">NODE 03</span>
+              <h3>Project Leadership</h3>
+              <p>
+                Led the development of an AI-based weather-driven energy consumption prediction project, coordinating team
+                efforts and guiding the implementation of data processing and modelling techniques.
+              </p>
+            </article>
+
+            <article class="lead-card" style="--i: 3">
+              <span class="lead-badge">NODE 04</span>
+              <h3>Venture Conclave (Start-up Stall) – IEDC</h3>
+              <p>
+                Led the setup and management of a startup stall, presenting products/services and engaging with potential
+                customers. Gained insightful experience in entrepreneurship, innovation, and startup ecosystems.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 07 CERTIFICATIONS (Alternating Ribbon Slide + Sheen Sweep) -->
+    <section class="section sec-certifications" id="certifications" data-label="CERTIFICATIONS" data-anim="ribbon">
+      <div class="scroll-feather feather-crimson" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="certifications">
+          <div>
+            <span class="section-eyebrow">07 // CERTIFICATIONS &amp; WORKSHOPS</span>
+            <h2 class="section-heading">Continuous Learning</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="cert-list">
+            <article class="cert-row cert-from-left" style="--i: 0">
+              <span class="cert-code">CERT // 01</span>
+              <div class="cert-info">
+                <h3>3D Game Development Workshop</h3>
+                <p>Foundational knowledge in game design and development concepts (NIT Calicut)</p>
+              </div>
+            </article>
+
+            <article class="cert-row cert-from-right" style="--i: 1">
+              <span class="cert-code">CERT // 02</span>
+              <div class="cert-info">
+                <h3>PMI (Project Management Institute) Kerala Wings 6th Edition</h3>
+                <p>Tech Fest</p>
+              </div>
+            </article>
+
+            <article class="cert-row cert-from-left" style="--i: 2">
+              <span class="cert-code">CERT // 03</span>
+              <div class="cert-info">
+                <h3>Google – Foundations of Cybersecurity</h3>
+                <p>Knowledge in networking, Linux, SQL, and core cybersecurity principles (Course by Google)</p>
+              </div>
+            </article>
+
+            <article class="cert-row cert-from-right" style="--i: 3">
+              <span class="cert-code">CERT // 04</span>
+              <div class="cert-info">
+                <h3>Venture Conclave (Start-up Stall) – IEDC</h3>
+                <p>Organised startup stall, presenting products/services and engaging with potential customers</p>
+              </div>
+            </article>
+
+            <article class="cert-row cert-from-left" style="--i: 4">
+              <span class="cert-code">CERT // 05</span>
+              <div class="cert-info">
+                <h3>Digital Marketing Workshop</h3>
+                <p>Foundational knowledge of online marketing, content strategy, and audience engagement</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 08 CONTACT -->
+    <footer class="section contact-section" id="contact" data-label="CONTACT" data-anim="curtain">
+      <div class="scroll-feather feather-ice" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-bar" data-toggle-section="contact">
+          <div>
+            <span class="section-eyebrow">08 // CONNECT</span>
+            <h2 class="section-heading">Let’s Build Something Remarkable</h2>
+          </div>
+          <button type="button" class="section-toggle-btn" aria-expanded="true">FOCUS ▾</button>
+        </div>
+
+        <div class="section-body">
+          <div class="contact-box">
+            <div class="contact-details">
+              <p class="section-lead">Open to internships, software engineering, AI/ML, and creative media collaborations.</p>
+              <div class="contact-strip">
+                <a href="mailto:mekhanaramanp06@gmail.com" class="chip-link">mekhanaramanp06@gmail.com</a>
+                <a href="tel:+917510923768" class="chip-link">+91 7510923768</a>
+                <a href="https://www.linkedin.com/in/mekhana-raman-p" target="_blank" rel="noopener noreferrer" class="chip-link">
+                  www.linkedin.com/in/mekhana-raman-p ↗
+                </a>
+              </div>
+            </div>
+            <div class="contact-actions">
+              <a href="#scrollStage" class="btn-outline" id="replayIntroBtn">↑ Replay Intro</a>
+              <a href="mailto:mekhanaramanp06@gmail.com" class="btn-primary">Email Mekhana</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-web-ledge" aria-hidden="true"></div>
+      <div class="container footer-meta">
+        <span>portfolio: MEKHANA RAMAN P</span>
+        <span>B.TECH CSE · 2026</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
